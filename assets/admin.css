@@ -1,0 +1,30 @@
+.pao-wrap .nav-tab-wrapper {
+	margin-bottom: 1em;
+}
+
+.pao-wrap .pao-muted {
+	color: #757575;
+}
+
+.pao-wrap .pao-status {
+	color: #757575;
+	font-weight: normal;
+}
+
+.pao-wrap .pao-required {
+	color: #d63638;
+}
+
+.pao-wrap .pao-preview {
+	font-family: Consolas, Monaco, monospace;
+	white-space: pre;
+	overflow-x: auto;
+}
+
+.pao-wrap .column-sync {
+	width: 6em;
+}
+
+.pao-wrap .column-last_export {
+	width: 22em;
+}
